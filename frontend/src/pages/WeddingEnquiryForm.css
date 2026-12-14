@@ -1,7 +1,6 @@
 /* WeddingEnquiryForm.css */
 
-/* General form styling */
-form {
+.wedding-enquiry-form {
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -54,7 +53,7 @@ form {
     box-shadow: 0 0 5px rgba(191, 154, 51, 0.5);
 }
 
-label {
+.wedding-enquiry-form label {
     font-weight: bold;
     color: #333;
     margin-bottom: 5px;
@@ -100,7 +99,7 @@ textarea.Inquiry-Form-Textarea {
 }
 
 /* Button styling */
-button[type="submit"] {
+.wedding-enquiry-form button[type="submit"] {
     background-color: #000;
     color: white;
     padding: 10px;
@@ -111,13 +110,108 @@ button[type="submit"] {
     transition: background-color 0.3s ease;
 }
 
-button[type="submit"]:hover {
+.wedding-enquiry-form button[type="submit"]:hover {
     background-color: #BF9A33;
 }
 
 /* Checkbox layout */
-div > input[type="checkbox"] {
+.chechbox {
     margin-right: 2px;
     margin-left: 25px;
+}
+
+.wedding-enquiry-modal .ant-modal-content {
+    max-height: calc(100vh - 40px);
+    padding: clamp(20px, 4vw, 34px);
+    overflow-y: auto;
+    border: 1px solid rgba(198, 166, 106, 0.32);
+    border-radius: 5px;
+    background: var(--color-white);
+    box-shadow: 0 24px 80px rgba(13, 30, 22, 0.22);
+}
+
+.wedding-enquiry-modal .Enquiry-h1 {
+    margin: 0 0 22px;
+    color: var(--color-forest);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(25px, 4vw, 34px);
+    font-weight: 400;
+}
+
+.wedding-enquiry-form {
+    gap: 8px;
+}
+
+.wedding-enquiry-form label {
+    margin: 4px 0 2px;
+    color: var(--color-ink);
+    font-size: 12px;
+}
+
+.wedding-enquiry-form .Wedding-Inquiry-Form-Input,
+.wedding-enquiry-form .Inquiry-Form-Textarea,
+.wedding-enquiry-form .InputFieldDropdownVenue,
+.wedding-enquiry-form .InputFieldDropdownItem {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid var(--color-line);
+    border-radius: 3px;
+    background: #fff;
+    color: var(--color-ink);
+    font-size: 14px;
+}
+
+.wedding-enquiry-form .Inquiry-Form-Textarea {
+    min-height: 88px;
+    resize: vertical;
+}
+
+.wedding-enquiry-form .wedding-flex-names {
+    gap: 14px;
+}
+
+.wedding-enquiry-form .wedding-flex-bridename,
+.wedding-enquiry-form .wedding-flex-groomname {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+}
+
+.wedding-enquiry-form .wedding-flex {
+    gap: 14px;
+}
+
+.wedding-enquiry-form .chechbox {
+    accent-color: var(--color-forest);
+}
+
+.wedding-enquiry-form button[type="submit"] {
+    min-height: 46px;
+    border: 1px solid var(--color-forest);
+    background: var(--color-forest);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: background 180ms ease, transform 180ms ease;
+}
+
+.wedding-enquiry-form button[type="submit"]:hover {
+    transform: translateY(-1px);
+    background: var(--color-forest-dark);
+}
+
+@media (max-width: 580px) {
+    .wedding-enquiry-modal {
+        max-width: calc(100vw - 24px);
+        margin: 12px auto;
+    }
+
+    .wedding-enquiry-form .wedding-flex-names,
+    .wedding-enquiry-form .wedding-flex {
+        flex-direction: column;
+        gap: 8px;
+    }
 }
 

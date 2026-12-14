@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './HomePage.css';
+import './HomePageRefresh.css';
 import Logo from "../img/Logo.png";
 import Service1 from "../img/services1.png";
 import Service2 from "../img/services2.jpg";
@@ -194,10 +195,25 @@ function HomePage() {
 
       <section className="hero" id="Home">
         <AutoImageSlider images={homePageImages} />
-        <div className="hero-content">         
-          <h1>Perfect Choice for All</h1>
-          <p>Your Special Events</p>
-          <button className="home-enquiry-btn" onClick={handleEnquiryClick}>Enquiry Now</button>
+        <div className="hero-content">
+          <p className="hero-eyebrow">A VENUE FOR EVERY KIND OF CELEBRATION</p>
+          <h1>Make room for<br /><em>moments worth</em><br />remembering.</h1>
+          <p className="hero-description">
+            From once-in-a-lifetime weddings to joyful get-togethers, celebrate
+            beautifully at DreamParadise.
+          </p>
+          <div className="hero-actions">
+            <button className="home-enquiry-btn" onClick={handleEnquiryClick}>
+              Plan your celebration <span aria-hidden="true">→</span>
+            </button>
+            <a className="hero-discover-link" href="#Services">
+              Discover the venue <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+          <div className="hero-caption">
+            <span className="hero-caption-rule" />
+            <span>GOOD COMPANY. BEAUTIFUL OCCASIONS.</span>
+          </div>
         </div>
       </section>
       
@@ -262,36 +278,64 @@ function HomePage() {
       </section>
 
       <section className="contact-us" id="Contactus">
-        <h2>Contact Us</h2>
-        <div className="contact-details-section">
-          <div className="contact-details">
-            <h3>Contact Details</h3>
-            <p>+94-112-555-555</p>
-            <p>dreamparadise@gmail.com</p>
-          </div>
-          <div className="contact-details">
-            <h3>Address</h3>
-            <p>area, city, landmark, pincode</p>
-          </div>
-          <div className="contact-details">
-            <h3>Business Hours</h3>
-            <p>Mon - Sun : 10:00 AM - 07:00 PM</p>
-          </div>
-        </div>
-        <div className="contact-form">
-          <form>
-          <div className='contact-form'>
-            <div className='contact-form-left'>
-              <input type="text" name="FullName" placeholder="Full Name" className='Contact-Form-Input'/><br />
-              <input type="text" name="ContactNumber" placeholder="Contact Number" className='Contact-Form-Input'/><br />
-              <input type="email" name="Email" placeholder="E-mail" className='Contact-Form-Input'/><br />
+        <div className="contact-layout">
+          <div className="contact-intro">
+            <p className="contact-eyebrow">LET'S START PLANNING</p>
+            <h2>Let’s make it<br /><em>memorable.</em></h2>
+            <p className="contact-intro-copy">
+              Tell us a little about the day you have in mind. We’d love to help
+              you find the right space and make every detail feel special.
+            </p>
+            <div className="contact-details-section">
+              <div className="contact-details">
+                <span className="contact-detail-label">GIVE US A CALL</span>
+                <a href="tel:+94-112-555-555">+94-112-555-555</a>
+              </div>
+              <div className="contact-details">
+                <span className="contact-detail-label">DROP US A NOTE</span>
+                <a href="mailto:dreamparadise@gmail.com">dreamparadise@gmail.com</a>
+              </div>
+              <div className="contact-details">
+                <span className="contact-detail-label">WHEN WE’RE HERE</span>
+                <p>Monday – Sunday, 10:00 AM – 07:00 PM</p>
+              </div>
             </div>
-            <div className='contact-form-right'>
-              <textarea name="Message" rows="4" cols="50" placeholder="Message" className='Contact-Form-Textarea'></textarea><br/>
-            </div>  
-            </div>         
-            <button className="contactus-btn">Submit</button>
-          </form>
+            <div className="contact-address">
+              <span className="contact-detail-label">FIND US</span>
+              <p>area, city, landmark, pincode</p>
+            </div>
+          </div>
+          <div className="contact-form-card">
+            <div className="contact-form-heading">
+              <span>WE’RE ALL EARS</span>
+              <h3>Send us a note</h3>
+              <p>Share your details and we’ll be in touch.</p>
+            </div>
+            <form>
+              <div className="contact-form-fields">
+                <label className="contact-field">
+                  <span>Your name</span>
+                  <input type="text" name="FullName" placeholder="e.g. Alex Morgan" className="Contact-Form-Input" />
+                </label>
+                <label className="contact-field">
+                  <span>Phone number</span>
+                  <input type="tel" name="ContactNumber" placeholder="+94" className="Contact-Form-Input" />
+                </label>
+                <label className="contact-field contact-field-wide">
+                  <span>Email address</span>
+                  <input type="email" name="Email" placeholder="you@example.com" className="Contact-Form-Input" />
+                </label>
+                <label className="contact-field contact-field-wide">
+                  <span>Tell us about your event</span>
+                  <textarea name="Message" rows="4" placeholder="What are you celebrating?" className="Contact-Form-Textarea" />
+                </label>
+              </div>
+              <button type="submit" className="contactus-btn">
+                Send your enquiry <span aria-hidden="true">→</span>
+              </button>
+              <p className="contact-form-note">We’ll only use your details to get back to you.</p>
+            </form>
+          </div>
         </div>
       </section>
 

@@ -65,13 +65,14 @@ function WeddingEnquiryForm({ show, handleClose }) {
     return (
         <div>
             <Modal
+                className="wedding-enquiry-modal"
                 visible={show}
                 onCancel={handleClose}
                 width={600}
                 footer={null}
             >
                 <h1 className='Enquiry-h1'>Wedding Ceremony Enquiry Form</h1>
-                <form onSubmit={handleSubmit}>
+                <form className="wedding-enquiry-form" onSubmit={handleSubmit}>
                     <div className='wedding-flex-names'>
                         <div className='wedding-flex-bridename'>
                             <label>Bride's Name</label><br />
@@ -211,9 +212,9 @@ function WeddingEnquiryForm({ show, handleClose }) {
 
                     <label>Additional Services</label>
                     <div>
-                        <input type="checkbox" name="services" value="DJ" onChange={handleChange}/> DJ
-                        <input type="checkbox" name="services" value="Live Band" onChange={handleChange}/> Live Band
-                        <input type="checkbox" name="services" value="Decorations" onChange={handleChange}/> Decorations
+                        <input className="chechbox" type="checkbox" name="services" value="DJ" onChange={handleChange}/> DJ
+                        <input className="chechbox" type="checkbox" name="services" value="Live Band" onChange={handleChange}/> Live Band
+                        <input className="chechbox" type="checkbox" name="services" value="Decorations" onChange={handleChange}/> Decorations
                     </div><br />
 
                     <button type="submit">Submit</button>

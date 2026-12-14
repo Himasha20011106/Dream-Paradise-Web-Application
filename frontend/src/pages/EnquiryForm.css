@@ -133,3 +133,94 @@ label {
 .enquiry-btn:hover {
     background-color: #BF9A33;
 }
+
+.event-enquiry-modal .ant-modal-content {
+    padding: clamp(22px, 5vw, 38px);
+    border: 1px solid rgba(198, 166, 106, 0.32);
+    border-radius: 5px;
+    background: var(--color-white);
+    box-shadow: 0 24px 80px rgba(13, 30, 22, 0.22);
+}
+
+.event-enquiry-modal .ant-modal-close {
+    color: var(--color-muted);
+}
+
+.event-enquiry-modal .ant-modal-close:hover {
+    background: #f1efe8;
+    color: var(--color-forest);
+}
+
+.event-enquiry-modal .Enquiry-h1 {
+    margin: 0 0 8px;
+    color: var(--color-forest);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(27px, 5vw, 36px);
+    font-weight: 400;
+}
+
+.event-enquiry-modal .Enquiry-p {
+    margin: 0 0 24px;
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.event-enquiry-modal .label {
+    display: block;
+    margin: 12px 0 4px;
+    color: var(--color-ink);
+    font-size: 12px;
+}
+
+.event-enquiry-modal .Inquiry-Form-Input,
+.event-enquiry-modal .Inquiry-Form-Textarea,
+.event-enquiry-modal .InputFieldDropdown {
+    width: 100%;
+    min-height: 44px;
+    margin: 6px 0 12px;
+    padding: 10px 12px;
+    border: 1px solid var(--color-line);
+    border-radius: 3px;
+    background: #fff;
+    color: var(--color-ink);
+    font-size: 14px;
+}
+
+.event-enquiry-modal .Inquiry-Form-Textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.event-enquiry-modal .InputFieldDropdown {
+    padding: 0 10px;
+}
+
+.event-enquiry-modal .enquiry-btn {
+    min-height: 46px;
+    margin: 12px 0 0;
+    border: 1px solid var(--color-forest);
+    border-radius: 3px;
+    background: var(--color-forest);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: background 180ms ease, transform 180ms ease;
+}
+
+.event-enquiry-modal .enquiry-btn:hover {
+    transform: translateY(-1px);
+    background: var(--color-forest-dark);
+}
+
+@media (max-width: 580px) {
+    .event-enquiry-modal {
+        max-width: calc(100vw - 24px);
+        margin: 12px auto;
+    }
+
+    .event-enquiry-modal .name {
+        flex-direction: column;
+        margin: 0;
+    }
+}

@@ -49,6 +49,7 @@ function EnquiryForm({ show, handleClose }) {
 
     return (
         <Modal
+            className="event-enquiry-modal"
             visible={show}
             onCancel={handleClose}
             width={570}
